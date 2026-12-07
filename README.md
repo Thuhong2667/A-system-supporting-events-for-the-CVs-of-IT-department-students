@@ -1,1 +1,0 @@
-# A-system-supporting-events-for-the-CVs-of-IT-department-students
