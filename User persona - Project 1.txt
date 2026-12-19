@@ -1,0 +1,42 @@
+﻿PHÂN TÍCH CHÂN DUNG NGƯỜI DÙNG 
+(USER PERSONA) – ĐỀ TÀI 9
+1. User Persona là gì?
+ - Định nghĩa: User Persona (Chân dung người dùng) là một hồ sơ hình mẫu hư cấu nhưng được xây dựng dựa trên dữ liệu và hành vi thực tế, đại diện cho một nhóm người dùng mục tiêu điển hình sẽ sử dụng sản phẩm/website.
+ - Các yếu tố cấu thành cốt lõi: Thông tin lý lịch cơ bản, bối cảnh học tập/làm việc, thói quen sử dụng công cụ số, mục tiêu mong muốn (Goals), nỗi đau/rào cản thực tế (Pain Points) và động lực hành động.
+2. Vai trò của User Persona trong phát triển sản phẩm Website/App
+ - Định hướng tính năng đúng trọng tâm: Giúp cả nhóm thống nhất sản phẩm đang giải quyết vấn đề cho ai, tránh sa đà vào việc làm thừa tính năng không cần thiết trong quỹ thời gian 4 tuần.
+ - Hỗ trợ thiết kế UI/UX phù hợp: Giúp team thiết kế giao diện, luồng thao tác (User Flow) và ngôn ngữ hiển thị sát với thói quen và tâm lý của sinh viên.
+ - Làm cơ sở ra quyết định kỹ thuật & ưu tiên MVP: Khi có tranh luận về việc nên làm tính năng nào trước, nhóm chỉ cần đối chiếu lại xem tính năng đó có giải quyết trực tiếp nỗi đau của Persona hay không.
+ - Tạo sự thống nhất cho cả team: Giúp các thành viên nhìn nhận bài toán dưới góc độ của người dùng thực tế thay vì chỉ đứng trên góc độ kỹ thuật.
+
+
+3. User Personas của Đề tài 9 (Định hướng sự nghiệp dài hạn & Giải tỏa lo âu mơ hồ cho sinh viên)
+Phân tầng đối tượng mục tiêu:
+* Nhóm người dùng cốt lõi (Primary Users – Sinh viên Năm 2 & Năm 3): Là nhóm chiếm tỷ trọng lớn nhất và có nhu cầu cấp thiết nhất. Ở giai đoạn chuyển giao giữa đại cương và chuyên ngành, các bạn bắt đầu đối mặt trực diện với áp lực định hướng nghề nghiệp nhưng vẫn còn quỹ thời gian 1–2 năm để xây dựng và thực thi chiến lược dài hạn.
+* Nhóm người dùng thứ cấp / mở rộng (Secondary Users – Sinh viên Năm 1 & Năm 4):
+   * Sinh viên Năm 1 (nhóm chủ động sớm): Đã xác định được ngành theo đuổi và muốn thiết lập lộ trình tích lũy năng lực bài bản ngay từ đầu để tránh lãng phí thời gian.
+   * Sinh viên Năm 4 (nhóm tái định vị / chuẩn bị hậu tốt nghiệp): Cần hệ thống hóa lại các kỹ năng cốt lõi còn thiếu trước khi ra trường, hoặc muốn xây dựng tầm nhìn chiến lược 1–2 năm tiếp theo sau khi bước chân vào thị trường lao động.
+Persona 1 (Đại diện Primary Users): Nguyễn Minh Khang – "Người chạy deadline theo quán tính"
+* Thông tin cơ bản: 20 tuổi, Sinh viên năm 2 khối ngành Công nghệ thông tin, GPA mức khá (2.8 – 3.2/4.0).
+* Bối cảnh & Thói quen: Đi học đầy đủ, hoàn thành tốt bài tập nhóm và đồ án trên trường. Chủ yếu dùng Note điện thoại hoặc Google Calendar để ghi nhớ lịch thi và hạn nộp bài tập ngắn hạn.
+* Mục tiêu (Goals): Tìm được vị trí thực tập đúng chuyên ngành vào năm 3; biết rõ cần học thêm kỹ năng thực tế nào ngoài giáo trình trên lớp.
+* Nỗi đau & Rào cản (Pain Points):
+   * Tư duy ngắn hạn: Quỹ thời gian bị cuốn theo lịch học và deadline từng tuần nên luôn có tâm lý "để thi xong rồi tính", dẫn đến việc hết năm 2 vẫn chưa có định hướng rõ ràng hay dự án cá nhân.
+   * Mù mờ bức tranh nghề nghiệp: Không biết doanh nghiệp tuyển dụng vị trí mục tiêu đang yêu cầu những kỹ năng cụ thể nào.
+   * Bị động: Chỉ học theo chương trình trên trường, thiếu công cụ chia nhỏ mục tiêu sự nghiệp 1–2 năm thành hành động cụ thể hàng tuần.
+* Câu nói đặc trưng: "Ngày nào cũng thấy mình bận làm bài tập, mà hỏi ra trường làm vị trí gì, cần chuẩn bị gì ngay bây giờ thì lại mông lung."
+Persona 2 (Đại diện Secondary Users & Nhóm chủ động): Trần Thảo Vy – "Người tham vọng nhưng ngợp thông tin"
+* Thông tin cơ bản: 21 tuổi, Sinh viên năm 3–4 (hoặc sinh viên năm 1 có định hướng sớm), có ý thức tự học và chủ động tìm hiểu thị trường lao động.
+* Bối cảnh & Thói quen: Thường xuyên theo dõi LinkedIn, các cộng đồng chuyên ngành; lưu nhiều tài liệu lộ trình (Roadmap) trên mạng và đăng ký nhiều khóa học online. Chịu kỳ vọng cao từ gia đình về việc ra trường có công việc ổn định, thu nhập tốt.
+* Mục tiêu (Goals): Xây dựng hồ sơ năng lực (CV/Portfolio) nổi bật trước khi tốt nghiệp; bắt kịp sự thay đổi nhanh của công nghệ và đáp ứng tiêu chuẩn tuyển dụng cao.
+* Nỗi đau & Rào cản (Pain Points):
+   * Lo âu mơ hồ & Áp lực so sánh (Peer Pressure): Dễ rơi vào trạng thái lo lắng, tự ti khi thấy bạn bè đồng trang lứa có thành tích, chứng chỉ hoặc đi thực tập sớm.
+   * Quá tải & Dàn trải: Muốn học nhiều thứ cùng lúc nhưng không đo lường được mức độ sẵn sàng của bản thân (đang đạt bao nhiêu % so với yêu cầu thực tế).
+   * Dễ mất động lực giữa chừng: Không thấy được sự tiến bộ tích lũy qua từng tuần nên dễ nản và bỏ ngang kế hoạch tự học.
+* Câu nói đặc trưng: "Lưu cả đống roadmap về máy rồi mà nhìn đâu cũng thấy mình thiếu, càng tìm hiểu càng áp lực không biết bắt đầu từ đâu."
+   * Nguyên nhân gốc rễ: Dùng thành tích của người khác làm thước đo duy nhất, bỏ qua xuất phát điểm và tốc độ tích lũy riêng của bản thân.
+   * Giải pháp đề xuất trên Web: Bảng theo dõi tiến độ cá nhân (Progress Log) ghi nhận từng bước tiến nhỏ qua từng tuần để củng cố động lực nội tại.
+* PP4: Quá tải tiêu chuẩn nghề nghiệp & công nghệ mới
+   * Biểu hiện thực tế: Hoang mang trước yêu cầu tuyển dụng ngày càng cao và tốc độ thay đổi công nghệ nhanh, dẫn đến học dàn trải nhiều thứ cùng lúc.
+   * Nguyên nhân gốc rễ: Thiếu bộ lọc ưu tiên kiến thức cốt lõi, dễ bị cuốn theo tâm lý sợ bỏ lỡ (FOMO) khi đọc quá nhiều tài liệu trên mạng.
+   * Giải pháp đề xuất trên Web: Lộ trình tinh gọn chia theo từng chặng (Milestone) gắn với từng học kỳ, tập trung vào các kỹ năng nền tảng quan trọng nhất.

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap CNTT — Định hướng từ năm 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Roadmap<span>CNTT</span></div>
+    <p class="tagline">Biến mục tiêu "đúng ngành" thành lộ trình cụ thể theo từng học kỳ.</p>
+  </header>
+
+  <main>
+    <!-- 01: chọn chuyên ngành + năm học -->
+    <section class="step" id="step-setup">
+      <div class="step-head">
+        <span class="step-num">01</span>
+        <div>
+          <h1>Bắt đầu từ đâu?</h1>
+          <p>Chọn chuyên ngành và năm học để nhận lộ trình phù hợp.</p>
+        </div>
+      </div>
+
+      <h2 class="subhead">Chuyên ngành</h2>
+      <div class="major-grid" id="major-grid"></div>
+
+      <h2 class="subhead">Năm học</h2>
+      <div class="year-grid" id="year-grid"></div>
+
+      <button class="btn-primary btn-propose" id="btn-propose">Đề xuất lộ trình →</button>
+    </section>
+
+    <!-- 02: đề xuất + thêm/bớt kỹ năng -->
+    <section class="step" id="step-customize" hidden>
+      <div class="step-head">
+        <span class="step-num">02</span>
+        <div>
+          <h1 id="customize-title">Lộ trình đề xuất</h1>
+          <p>Bớt kỹ năng chưa phù hợp, hoặc thêm kỹ năng bạn muốn học.</p>
+        </div>
+        <button class="btn-ghost" id="btn-back-setup">← Đổi ngành / năm</button>
+      </div>
+
+      <div class="milestones" id="customize-milestones"></div>
+
+      <form class="add-form" id="add-form">
+        <input type="text" id="new-skill" placeholder="Tên kỹ năng muốn thêm..." maxlength="80" required>
+        <select id="new-milestone" aria-label="Học kỳ"></select>
+        <button type="submit" class="btn-primary">+ Thêm</button>
+      </form>
+
+      <button class="btn-primary btn-finish" id="btn-finish">Vào trang chính →</button>
+    </section>
+
+    <!-- 03: trang chính -->
+    <section class="step" id="step-dashboard" hidden>
+      <div class="step-head">
+        <span class="step-num">03</span>
+        <div>
+          <h1 id="dashboard-title">Lộ trình của bạn</h1>
+          <p>Tick vào thẻ đã đạt. Tiến độ được lưu trên trình duyệt.</p>
+        </div>
+        <button class="btn-ghost" id="btn-edit">✎ Chỉnh sửa lộ trình</button>
+      </div>
+
+      <div class="milestones" id="dashboard-milestones"></div>
+    </section>
+  </main>
+
+  <div class="progress-bar" id="progress-panel" hidden>
+    <div class="progress-info">
+      <span class="progress-label">Tiến độ của bạn</span>
+      <strong id="progress-count">0 / 0</strong>
+      <span id="progress-percent">0%</span>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    <details id="done-list-wrap">
+      <summary>Đã đạt</summary>
+      <ul id="done-list"></ul>
+    </details>
+  </div>
+
+  <footer>Bản MVP · Dữ liệu thẻ lưu trong <code>script.js</code> · Lộ trình &amp; tiến độ lưu trong trình duyệt.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
