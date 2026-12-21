@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studimap - Định hướng nghề nghiệp cho sinh viên</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Điều hướng chính">
+      <a href="#trang-chu" class="brand-logo"><span class="brand-studi">Studi</span><span class="brand-map">map</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở menu điều hướng">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger"></span>
+      </label>
+
+      <div class="nav-menu-wrapper">
+        <ul class="nav-links">
+          <li><a href="#trang-chu" class="nav-link">Trang chủ</a></li>
+          <li><a href="#tong-quan" class="nav-link">Tổng quan</a></li>
+          <li><a href="#tinh-nang" class="nav-link">Tính năng</a></li>
+          <li><a href="#lo-trinh" class="nav-link">Lộ trình</a></li>
+        </ul>
+        <a href="#lo-trinh" class="nav-cta">Bắt đầu</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="trang-chu" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Lộ trình nghề nghiệp theo từng học kỳ cho sinh viên</h1>
+          <p class="hero-description">Chọn ngành và năm học để biết trước kỹ năng cần tích lũy và những đầu việc cụ thể theo từng học kỳ.</p>
+          <a href="#lo-trinh" class="hero-cta">Tạo lộ trình</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tong-quan" class="overview-section">
+      <div class="overview-container">
+        <div class="overview-header">
+          <h2 class="overview-title">Tại sao có <span class="brand-studi">Studi</span><span class="brand-map">map</span>?</h2>
+          <div class="overview-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <i class="bi bi-compass divider-icon" aria-hidden="true"></i>
+            <span class="divider-line"></span>
+          </div>
+        </div>
+
+        <div class="overview-layout">
+          <div class="overview-col">
+            <div class="overview-item">
+              <div class="item-icon" aria-hidden="true"><i class="bi bi-bullseye"></i></div>
+              <div class="item-content">
+                <h3 class="item-title">Thực tế</h3>
+                <p class="item-text">Bám sát kỹ năng nhà tuyển dụng thường yêu cầu, tránh học lan man.</p>
+              </div>
+            </div>
+
+            <div class="overview-item">
+              <div class="item-icon" aria-hidden="true"><i class="bi bi-calendar2-check"></i></div>
+              <div class="item-content">
+                <h3 class="item-title">Vừa sức</h3>
+                <p class="item-text">Chia nhỏ theo từng học kỳ và tuần để không đụng lịch thi.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="overview-visual compass-svg" aria-hidden="true"></div>
+
+          <div class="overview-col">
+            <div class="overview-item">
+              <div class="item-icon" aria-hidden="true"><i class="bi bi-graph-up"></i></div>
+              <div class="item-content">
+                <h3 class="item-title">Dễ theo dõi</h3>
+                <p class="item-text">Ghi nhận tiến độ qua từng tuần để thấy rõ mình tiến bộ, bớt áp lực so sánh.</p>
+              </div>
+            </div>
+
+            <div class="overview-item">
+              <div class="item-icon" aria-hidden="true"><i class="bi bi-mortarboard"></i></div>
+              <div class="item-content">
+                <h3 class="item-title">Đa ngành</h3>
+                <p class="item-text">Phù hợp cho nhiều nhóm ngành khác nhau, từ sinh viên năm 1 đến năm 4.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tinh-nang" class="features-section">
+      <div class="features-container">
+        <div class="features-header">
+          <h2 class="features-title">Tính năng nổi bật</h2>
+          <div class="features-double-line" aria-hidden="true">
+            <span class="double-line-top"></span>
+            <span class="double-line-bottom"></span>
+          </div>
+        </div>
+
+        <div class="features-bento">
+          <article class="bento-card bento-span-7">
+            <div class="bento-top-bar">
+              <div class="bento-icon" aria-hidden="true"><i class="bi bi-signpost-split"></i></div>
+              <span class="bento-tag">01</span>
+            </div>
+            <h3 class="bento-title">Lộ trình theo chặng</h3>
+            <p class="bento-description">Chia mục tiêu 1–2 năm thành từng học kỳ rõ ràng, ưu tiên kỹ năng nền tảng thay vì dàn trải.</p>
+          </article>
+
+          <article class="bento-card bento-span-5">
+            <div class="bento-top-bar">
+              <div class="bento-icon" aria-hidden="true"><i class="bi bi-layers"></i></div>
+              <span class="bento-tag">02</span>
+            </div>
+            <h3 class="bento-title">Lọc kỹ năng cốt lõi</h3>
+            <p class="bento-description">Tóm gọn các yêu cầu tuyển dụng phổ biến của ngành để bạn biết nên học gì trước, tránh FOMO.</p>
+          </article>
+
+          <article class="bento-card bento-span-5">
+            <div class="bento-top-bar">
+              <div class="bento-icon" aria-hidden="true"><i class="bi bi-journal-check"></i></div>
+              <span class="bento-tag">03</span>
+            </div>
+            <h3 class="bento-title">Nhật ký tiến độ tuần</h3>
+            <p class="bento-description">Tích chọn những đầu việc nhỏ đã xong mỗi tuần để tự đo mức độ sẵn sàng của bản thân.</p>
+          </article>
+
+          <article class="bento-card bento-span-7">
+            <div class="bento-top-bar">
+              <div class="bento-icon" aria-hidden="true"><i class="bi bi-bookmark"></i></div>
+              <span class="bento-tag">04</span>
+            </div>
+            <h3 class="bento-title">Lưu &amp; xem lại dễ dàng</h3>
+            <p class="bento-description">Theo dõi lại toàn bộ lộ trình và các đầu việc đã đánh dấu ngay trên trình duyệt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lo-trinh" class="roadmap-section">
+      <div class="roadmap-wrapper">
+        <div class="roadmap-intro">
+          <h2 class="roadmap-title">Một <span class="roadmap-title-gold">lộ trình dài hạn</span> trông sẽ như thế nào</h2>
+          <p class="roadmap-subtext">4 chặng cụ thể giúp sinh viên đi từ định hướng ban đầu đến sẵn sàng ứng tuyển.</p>
+        </div>
+
+        <div class="roadmap-stage">
+          <div class="roadmap-svg" aria-hidden="true"></div>
+
+          <article class="roadmap-step step-1 step-right">
+            <div class="step-badge" aria-hidden="true">1</div>
+            <div class="step-content">
+              <h3 class="step-heading">Chặng 1 · Xác định mục tiêu</h3>
+              <p class="step-text">Chốt 1–2 hướng đi phù hợp và xem trước các kỹ năng doanh nghiệp thường cần.</p>
+            </div>
+          </article>
+
+          <article class="roadmap-step step-2 step-left">
+            <div class="step-badge" aria-hidden="true">2</div>
+            <div class="step-content">
+              <h3 class="step-heading">Chặng 2 · Xây nền tảng</h3>
+              <p class="step-text">Lọc ra phần kiến thức còn thiếu và sắp xếp thứ tự ưu tiên để học đúng trọng tâm.</p>
+            </div>
+          </article>
+
+          <article class="roadmap-step step-3 step-right">
+            <div class="step-badge" aria-hidden="true">3</div>
+            <div class="step-content">
+              <h3 class="step-heading">Chặng 3 · Thực hành thực tế</h3>
+              <p class="step-text">Làm dự án nhỏ, bài tập ứng dụng hoặc tham gia hoạt động chuyên môn để có kết quả rõ ràng.</p>
+            </div>
+          </article>
+
+          <article class="roadmap-step step-4 step-left">
+            <div class="step-badge" aria-hidden="true">4</div>
+            <div class="step-content">
+              <h3 class="step-heading">Chặng 4 · Hoàn thiện &amp; tiến xa hơn</h3>
+              <p class="step-text">Đóng gói hồ sơ, ứng tuyển cơ hội phù hợp và đặt tiếp mục tiêu cho giai đoạn sau.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-brand-title"><span class="footer-studi">Studi</span><span class="footer-map">map</span></h3>
+          <p class="footer-brand-text">Hỗ trợ sinh viên xây lộ trình học tập và định hướng nghề nghiệp dài hạn.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Điều hướng nhanh</h4>
+          <ul class="footer-links">
+            <li><a href="#tong-quan" class="footer-link">Tổng quan</a></li>
+            <li><a href="#tinh-nang" class="footer-link">Tính năng</a></li>
+            <li><a href="#lo-trinh" class="footer-link">Lộ trình mẫu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Thông tin &amp; Liên hệ</h4>
+          <p class="footer-info-text">Đề tài 9 - Nhóm 7</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2026 Studimap</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

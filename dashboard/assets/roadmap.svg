@@ -1,0 +1,17 @@
+<svg viewBox="0 0 600 820" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M 180 0 L 180 140 C 180 215, 420 185, 420 265 L 420 335 C 420 405, 180 375, 180 460 L 180 535 C 180 605, 420 575, 420 660 L 420 735 C 420 775, 300 785, 300 820" stroke="#D6DEEA" stroke-width="56" stroke-linecap="butt" stroke-linejoin="round"/>
+            <path d="M 180 0 L 180 140 C 180 215, 420 185, 420 265 L 420 335 C 420 405, 180 375, 180 460 L 180 535 C 180 605, 420 575, 420 660 L 420 735 C 420 775, 300 785, 300 820" stroke="#0B1F3A" stroke-width="44" stroke-linecap="butt" stroke-linejoin="round"/>
+            <path d="M 180 0 L 180 140 C 180 215, 420 185, 420 265 L 420 335 C 420 405, 180 375, 180 460 L 180 535 C 180 605, 420 575, 420 660 L 420 735 C 420 775, 300 785, 300 820" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 12" stroke-linecap="butt"/>
+
+            <line x1="180" y1="95" x2="234" y2="95" stroke="#C9A227" stroke-width="2.5"/>
+            <circle cx="180" cy="95" r="7" fill="#C9A227"/>
+
+            <line x1="420" y1="295" x2="318" y2="295" stroke="#C9A227" stroke-width="2.5"/>
+            <circle cx="420" cy="295" r="7" fill="#C9A227"/>
+
+            <line x1="180" y1="495" x2="234" y2="495" stroke="#C9A227" stroke-width="2.5"/>
+            <circle cx="180" cy="495" r="7" fill="#C9A227"/>
+
+            <line x1="420" y1="695" x2="318" y2="695" stroke="#C9A227" stroke-width="2.5"/>
+            <circle cx="420" cy="695" r="7" fill="#C9A227"/>
+          </svg>
